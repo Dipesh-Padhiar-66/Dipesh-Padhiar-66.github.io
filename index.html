@@ -1,9 +1,25 @@
-<!doctype html>
-<html lang="en"><head>
-    <meta content="text/html; charset=UTF-8" http-equiv="content-type">
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <!-- ==========================================
+         PAGE SETTINGS
+         ========================================== -->
+
+    <!-- Character encoding and mobile device settings -->
+    <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Browser tab title -->
     <title>My Website</title>
+
+    <!-- Page styling (CSS) -->
     <style>
+
+        /* ==========================================
+           GENERAL PAGE SETTINGS
+           ========================================== */
+
         body {
             margin: 0;
             font-family: Arial, sans-serif;
@@ -11,12 +27,22 @@
             color: #263238;
         }
 
+
+        /* ==========================================
+           HEADER
+           ========================================== */
+
         header {
             background: #172b4d;
             color: white;
             padding: 25px;
             text-align: center;
         }
+
+
+        /* ==========================================
+           NAVIGATION MENU
+           ========================================== */
 
         nav {
             background: #263f65;
@@ -30,11 +56,21 @@
             margin: 0 15px;
         }
 
+
+        /* ==========================================
+           MAIN CONTENT AREA
+           ========================================== */
+
         main {
             max-width: 900px;
             margin: 40px auto;
             padding: 25px;
         }
+
+
+        /* ==========================================
+           CONTENT SECTIONS
+           ========================================== */
 
         section {
             background: white;
@@ -43,6 +79,11 @@
             border-radius: 10px;
             box-shadow: 0 2px 8px #00000010;
         }
+
+
+        /* ==========================================
+           BUTTON STYLING
+           ========================================== */
 
         .button {
             display: inline-block;
@@ -53,82 +94,259 @@
             text-decoration: none;
         }
 
+
+        /* ==========================================
+           IMAGE SETTINGS
+           ========================================== */
+
+        img {
+            max-width: 100%;
+            height: auto;
+            display: block;
+        }
+
+
+        /* ==========================================
+           FOOTER
+           ========================================== */
+
         footer {
             text-align: center;
             padding: 25px;
             background: #172b4d;
             color: white;
         }
-    </style>
-  <meta name="generator" content="Free Visual HTML Editor">
-</head>
-  <body>
-    <header>
-      <h1>Welcome to My Website</h1>
-      <p>A website built with GitHub Pages</p>
-    </header>
-    <nav> <a href="#home">Home</a> <a href="#about">About</a> <a href="#projects">Projects</a>
-      <a href="#contact">Contact</a> </nav>
-    <main>
-      <section id="home">
-        <h2>Home</h2>
-        <p>Welcome to my website, hosted on GitHub Pages.</p>
-        <p>Just a little somewhere that I can share tips, programs, and thoughts
-          that some people may find interesting or useful.</p>
-        <a class="button" href="#projects">Explore my projects</a> </section>
-      <section id="about">
-        <h2>About Me</h2>
-        I am an engineer with a background in Electronics, I studied at
-        Loughborough University (UK) many moons ago, but have expanded my
-        knowledge since through the many years I have worked in the automotive
-        industry. I would class myself as more of a systems or controls
-        engineer, my role is more of a problem solver in a crisis situation. I'm
-        the one that runs towards a situation !
-        <p>I love puzzles, solved the Rubik's Cube back when it was first
-          released in 1980 - Thanks Dad, best present I ever received !
-          Currently working on getting an 8x8 cube.</p>
-        <p>I am a huge Trekkie, and also anything Gerry Anderson and
-          Supermarionation - Thunderbirds, Joe 90, Captain Scarlet et al. I
-          think the story lines were brilliant, and some of the acting was
-          better than the actors we have today !!</p>
-        <p>
-	<a href="Cam.jpg"><img style="width: 300px; height: 300px;" title="Me as a Thunderbird puppet" alt="Thunderbird Me" src="Thunderbird Me.png" class=""></a>
-	</p>
-      </section>
-      <section id="projects">
-        <h2>My Projects</h2>
-        <br>
-        <b>Web Cam Recorder</b><br>
-        <p>A free webcam recording application developed as an experiment to
-          explore how far AI can be used to create a complete working software
-          application. <a href="https://github.com/Dipesh-Padhiar-66/DP-Web-Cam-Recorder" target="_blank" rel="noopener noreferrer">View the source code and
-            project on GitHub <br>
-          </a></p>
-        <a href="Cam.jpg"><img style="width: 202px; height: 224px;" title="Web-Cam-Recorder" alt="WebCam" src="Cam.jpg" class=""></a>
-        <p><a href="https://github.com/Dipesh-Padhiar-66/DP-Web-Cam-Recorder" target="_blank" rel="noopener noreferrer"><br>
-          </a></p>
-        <p><b>Excel Scan Codes Generator</b></p>
-        <p>A free Excel Add-In to generate and maintain 1D and 2D bar codes
-          directly within Microsoft Excel. <a href="https://github.com/Dipesh-Padhiar-66/Excel-Scan-Codes-Generator" target="_blank" rel="noopener noreferrer">View the source code and
-            project on GitHub <br>
-          </a></p>
-        <style>
-          img {
-            max-width: 100%;  /* Ensures it scales down dynamically but never exceeds its original size */
-            height: auto;     /* Maintains the original aspect ratio so it doesn't look stretched */
-            display: block;   /* Removes default inline spacing at the bottom */
-          }
-        </style> <img src="AddIn.jpg" alt="Responsive image">
-        <section id="contact">
-          <h2>Contact</h2>
-          <p>You can find my GitHub page and my projects here <a title="My GitHub page" href="https://github.com/Dipesh-Padhiar-66">View My GitHub Page</a></p>
-        </section>
-      </section>
-    </main>
-    <footer>
-      <p>© 2026 My Website</p>
-    </footer>
-  
 
-<div id="fvhe-watermark" style="position:fixed!important;bottom:0!important;left:0!important;right:0!important;background:linear-gradient(90deg,#0d1520,#112040)!important;border-top:1px solid rgba(10,167,255,.45)!important;padding:8px 20px!important;text-align:center!important;font:500 12px/1.4 system-ui,-apple-system,Segoe UI,sans-serif!important;color:rgba(230,240,255,.75)!important;z-index:2147483647!important;display:flex!important;align-items:center!important;justify-content:center!important;gap:10px!important"><span style="color:#0aa7ff;font-size:16px">✏️</span><span>Edited with <strong style="color:#4dc8ff">Free Visual HTML Editor</strong></span><span style="opacity:.35">|</span><a href="https://onlinegratis.net/buy/free-html-editor.php?src=watermark" target="_blank" rel="noopener" style="color:#f5b432;text-decoration:none;font-weight:700">⭐ Upgrade to PRO</a></div>
-</body></html>
+    </style>
+    
+</head>
+
+
+<body>
+
+    <!-- ==========================================
+         WEBSITE HEADER
+         ========================================== -->
+
+    <header>
+        <h1>Welcome to My Website</h1>
+        <p>A website built with GitHub Pages</p>
+    </header>
+
+
+    <!-- ==========================================
+         MAIN NAVIGATION MENU
+         Links jump to the relevant page sections
+         ========================================== -->
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+
+    <!-- ==========================================
+         MAIN WEBSITE CONTENT
+         ========================================== -->
+
+    <main>
+
+
+        <!-- ======================================
+             HOME SECTION
+             ====================================== -->
+
+        <section id="home">
+
+            <h2>Home</h2>
+
+            <p>
+                Welcome to my website, hosted on GitHub Pages.
+            </p>
+
+            <p>
+                Just a little somewhere that I can share tips,
+                programs, and thoughts that some people may find
+                interesting or useful.
+            </p>
+
+            <!-- Button linking to the Projects section -->
+            <a class="button" href="#projects">
+                Explore my projects
+            </a>
+
+        </section>
+
+
+
+        <!-- ======================================
+             ABOUT ME SECTION
+             ====================================== -->
+
+        <section id="about">
+
+            <h2>About Me</h2>
+
+            <p>
+                I am an engineer with a background in Electronics,
+                I studied at Loughborough University (UK) many moons
+                ago, but have expanded my knowledge since through
+                the many years I have worked in the automotive
+                industry.
+
+                I would class myself as more of a systems or
+                controls engineer, my role is more of a problem
+                solver in a crisis situation.
+
+                I'm the one that runs towards a situation!
+            </p>
+
+            <p>
+                I love puzzles, solved the Rubik's Cube back when
+                it was first released in 1980 - Thanks Dad, best
+                present I ever received!
+
+                Currently working on getting an 8x8 cube.
+            </p>
+
+            <p>
+                I am a huge Trekkie, and also anything Gerry Anderson
+                and Supermarionation - Thunderbirds, Joe 90,
+                Captain Scarlet et al.
+
+                I think the story lines were brilliant, and some
+                of the acting was better than the actors we have
+                today!!
+            </p>
+
+            <!-- Personal photograph / Thunderbird puppet image -->
+            <p>
+                <a href="Thunderbird Me.png">
+                    <img
+                        src="Thunderbird Me.png"
+                        alt="Thunderbird Me"
+                        title="Me as a Thunderbird puppet"
+                        style="width: 300px; height: 300px;"
+                    >
+                </a>
+            </p>
+
+        </section>
+
+
+
+        <!-- ======================================
+             PROJECTS SECTION
+             ====================================== -->
+
+        <section id="projects">
+
+            <h2>My Projects</h2>
+
+
+            <!-- ----------------------------------
+                 PROJECT 1: WEB CAM RECORDER
+                 ---------------------------------- -->
+
+            <h3>Web Cam Recorder</h3>
+
+            <p>
+                A free webcam recording application developed as
+                an experiment to explore how far AI can be used
+                to create a complete working software application.
+
+                <a
+                    href="https://github.com/Dipesh-Padhiar-66/DP-Web-Cam-Recorder"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                >
+                    View the source code and project on GitHub
+                </a>
+            </p>
+
+            <!-- Project screenshot -->
+            <a href="Cam.jpg">
+                <img
+                    src="Cam.jpg"
+                    alt="Web Cam Recorder application"
+                    style="width: 202px;"
+                >
+            </a>
+
+
+            <!-- ----------------------------------
+                 PROJECT 2: EXCEL SCAN CODES GENERATOR
+                 ---------------------------------- -->
+
+            <h3>Excel Scan Codes Generator</h3>
+
+            <p>
+                A free Excel Add-In to generate and maintain
+                1D and 2D bar codes directly within Microsoft Excel.
+
+                <a
+                    href="https://github.com/Dipesh-Padhiar-66/Excel-Scan-Codes-Generator"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                >
+                    View the source code and project on GitHub
+                </a>
+            </p>
+
+            <!-- Project screenshot -->
+            <img
+                src="AddIn.jpg"
+                alt="Excel Scan Codes Generator"
+            >
+
+        </section>
+
+
+
+        <!-- ======================================
+             CONTACT SECTION
+             ====================================== -->
+
+        <section id="contact">
+
+            <h2>Contact</h2>
+
+            <p>
+                You can find my GitHub page and my projects here:
+
+                <a
+                    title="My GitHub page"
+                    href="https://github.com/Dipesh-Padhiar-66"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                >
+                    View My GitHub Page
+                </a>
+            </p>
+
+        </section>
+
+
+    </main>
+
+
+
+    <!-- ==========================================
+         WEBSITE FOOTER
+         ========================================== -->
+
+    <footer>
+
+        <p>© 2026 My Website</p>
+
+    </footer>
+
+
+    <!-- ==========================================
+         END OF WEBSITE
+         ========================================== -->
+
+</body>
+</html>
